@@ -6,6 +6,6 @@ See [random-walking-box/main.py](https://github.com/vienai8d/kivy-memo/blob/mast
 
 ## Box Control
 
-![Sep-23-2019 15-43-27](https://user-images.githubusercontent.com/31370233/65429317-eeffc400-de50-11e9-8630-fdeddc2303cd.gif)
+![Sep-23-2019 22-26-31](https://user-images.githubusercontent.com/31370233/65429499-3e45f480-de51-11e9-9057-f8f4ae9b6bfe.gif)
 
 See [box-control/main.py](https://github.com/vienai8d/kivy-memo/blob/master/box-control/main.py).
