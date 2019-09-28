@@ -22,3 +22,9 @@ See [bound-balls/main.py](https://github.com/vienai8d/kivy-memo/blob/master/boun
 ![Sep-28-2019 22-29-52](https://user-images.githubusercontent.com/31370233/65817221-aaed3480-e23f-11e9-97cb-fa720df05589.gif)
 
 See [try-hovering/main.py](https://github.com/vienai8d/kivy-memo/blob/master/try-hovering/main.py)
+
+## Rainbow Block Breaker
+
+![Sep-29-2019 01-36-27](https://user-images.githubusercontent.com/31370233/65819624-a766a700-e259-11e9-99c0-ecfbb5be761a.gif)
+
+See [rainbow-block-breaker/main.py](https://github.com/vienai8d/kivy-memo/blob/master/rainbow-block-breaker/main.py)
